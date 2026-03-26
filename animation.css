@@ -1,0 +1,15 @@
+@keyframes seta {
+    from{
+        transform: translateY(-80px);
+        opacity: 0;
+        filter: blur(5px);
+    }to{
+        transform: translateY(0px);
+        opacity: 1;
+        filter: blur(0);
+    }
+}
+
+.setaPrincipal {
+    animation: seta 2s ease infinite forwards;
+}

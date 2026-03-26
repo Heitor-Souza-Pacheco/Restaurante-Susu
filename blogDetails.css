@@ -1,0 +1,1003 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+::selection {
+    background-color: bisque;
+    color: white;
+}
+
+body {
+    overflow-x: hidden;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+}
+
+
+a:hover {
+    text-decoration: underline;
+    color: wheat;
+}
+
+.navCabe {
+    position: sticky;
+    top: 0;
+    text-align: center;
+    padding-top: 10px;
+    height: 90px;
+    background-color: white; 
+    z-index: 1000;
+    transform: translateX(-10px);
+}
+
+.navegacao {
+    transform: translateX(10px);
+}
+
+li {
+    display: inline-block;
+    margin: 50px 40px;
+    text-align: center;
+    font-family: Roboto;
+    font-size: 13px;
+    font: 600;
+    text-transform: uppercase;
+    transform: translateY(-50px);
+}
+
+.drop {
+    position: relative;
+}
+
+.drop:hover .dropMenu{
+ display: block;
+}
+
+.dropMenu {
+   position: absolute;
+   top: 100%;
+   background-color: white;
+   height: 96.19px;
+   width: 160px;
+   display: none;
+}
+
+.dropMenu li {
+    margin: 0;
+    transform: translateY(10px);
+    width: 100%;
+    text-align: left;
+    padding: 4px 24px;
+    margin-top: 10px;
+}
+
+.decoracao {
+    position: absolute;
+    transform: translate(830px, -200px) rotate(45deg);
+    z-index: -1;
+    width: 200px;
+    height: 200px;
+    background-color: white;
+}
+
+.imgPrincipal {
+    width: 1500px;
+    height: 700px;
+}
+
+.cabecalhoSite {
+    margin: auto;
+    text-align: center;
+}
+
+.imgTexto {
+    position: relative;
+    transform: translateY(-450px);
+    color: white;
+    font-family: Playfair+Display, serif;
+    font-size: 40px;
+    font-weight: 200;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+}
+
+.linhaImg {
+    width: 30%;
+    margin: auto;
+    height: 2px;
+    background-color: white;
+}
+
+.imgLink {
+    color: white;
+    text-decoration: none;
+}
+
+.pTitulo {
+    margin-top: 10px;
+    font-size: 18px;
+    font-family: Roboto, sans-serif;
+}
+
+.logo {
+    height: 80px;
+    margin-right: 90px;
+    margin-left: 100px;
+}
+
+.seta {
+    position: absolute;
+    transform: translate(910px, -240px);
+}
+
+.decoracaoDireita {
+    position: fixed;
+    text-align: end;
+    transform: translate(1769px, -600px);
+    z-index: 999999999;
+}
+
+.decoracaoDireitaTexto {
+    position: relative;
+    rotate: 270deg;
+    transform: translate(100px, 15px);
+    color: black;
+    font-family: Roboto, sans-serif;
+    font-size: 13px;
+    text-transform: uppercase;
+    z-index: 9999999999;
+}
+
+.decoracaoDireita:hover .decoracaoDireitaTexto{
+    transform: rotate(90deg) translateY(-100px);
+    transition: 0.5s;
+}
+
+.decoracaoEsquerda {
+    position: fixed;
+    text-align: start;
+    transform: translateY(-600px);
+    z-index: 999999999;
+}
+
+.decoracaoEsquerdaTexto {
+    position: relative;
+    transform: translate(-20px, -90px) rotate(90deg);
+    color: black;
+    font-family: Roboto, sans-serif;
+    font-size: 13px;
+    text-transform: uppercase;
+    z-index: 9999999999;
+}
+
+.decoracaoEsquerda:hover .decoracaoEsquerdaTexto{
+   transform: rotate(360deg) translateY(-100px);
+    transition: 0.5s;
+}
+
+.homeSection {
+    display: inline-block;
+    width: 100%;
+    margin-left: 15rem;
+}
+
+.menu {
+    width: 20%;
+    transform: translate(100px, 200px);
+}
+
+.menuTitulo {
+    font-family: Playfair Display;
+    font-size: 50px;
+    font-weight: 600;
+}
+
+.menuP {
+    line-height: 1.5rem;
+    margin-top: 3rem;
+    margin-bottom: 3rem;
+}
+
+.menuBotao {
+    background-color: wheat;
+    padding: 1rem 2rem;
+    border: none;
+    margin-left: 1rem;
+    color: rgb(255, 255, 255);
+    font-family: Playfair Display;
+    font-weight: 600;
+    font-size: 20px;
+}
+
+.menuBotao:hover {
+    transition: 0.3s;
+    background-color: transparent;
+    border: solid wheat 1px;
+    color: wheat;
+}
+
+.cardapio {
+    background-color: wheat;
+    position: relative;
+    transform: translate(700px, -642px);
+    width: 650px;
+    padding-bottom: 5rem;  
+}
+
+
+.cardapioTitulo {
+    font-family: Playfair Display;
+    font-size: 25px;
+    text-align: center;
+    padding-top: 8rem;
+}
+
+.cardapioPTitulo {
+    text-align: center;
+    margin-top: 5rem;
+    font-family: Roboto, sans-serif;
+    color: black;
+    font-weight: 600;
+}
+
+.cardapioPDescricao {
+    margin-top: 2rem;
+    text-align: center;
+    font-family: Roboto;
+    font-weight: 400;
+}
+
+.img1 {
+    position: absolute;
+    transform: translate(200px, -750px);
+}
+
+.img2 {
+    position: absolute;
+    transform: translate(800px, -400px);
+}
+
+.img3 {
+    position: absolute;
+    transform: translate(300px, 100px);
+}
+
+.img4{
+    position: relative;
+    transform: translate(800px, 190px);
+}
+
+.homeSection {
+    margin-bottom: 20rem;
+}
+
+.formularioSection {
+    height: 100vh;
+    display: inline-block;
+}
+
+.forms {
+    background-color: wheat;
+    padding: 7rem;
+    width: 640px;
+    margin-left:20rem;
+}
+
+input {
+    background-color: white;
+    border: none;
+    outline: none;
+    width: 415px;
+    height: 50px;
+    padding-left: 1rem;
+    margin-bottom: 2rem;
+}
+
+.inp1 {
+    width: 500px;
+}
+
+.inp1 input {
+    width: 200px;
+    margin-right: 10px;
+}
+
+.inp2 {
+    width: 500px;
+}
+
+.inp2 input {
+    width: 200px;
+    margin-right: 10px;
+}
+
+textarea {
+    background-color: white;
+    border: none;
+    outline: none;
+    width: 415px;
+    height: 100px;
+    padding-left: 1rem;
+    padding-top: 1rem;
+    margin-bottom: 2rem;
+}
+
+.formsBotao {
+    background-color: black;
+    color: white;
+    font-family: Playfair Display;
+    font-weight: 600;
+    padding: 0.5rem 1.5rem;
+    margin-left: 17rem;
+}
+
+.formsEscrito {
+    width: 300px;
+    position: absolute;
+    transform: translate(1100px, -850px);
+}
+
+.formsTitulo {
+    font-family: Roboto, sans-serif;
+    font-size: 70px;
+    line-height: 5rem;
+    margin-bottom: 3rem;
+    font-weight: 600;
+}
+
+.formsP {
+    font-family: Roboto;
+    font-size: 17px;
+    color: black;
+    font-weight: 400;
+    line-height: 1.5rem;
+}
+
+.chefeTexto {
+    padding: 7rem;
+    width: 640px;
+    margin-left:20rem;
+}
+
+.chefeTitulo {
+    font-family: Playfair Display;
+    font-size: 40px;
+    width: 200px;
+    margin-bottom: 2rem;
+}
+
+.chefeP {
+    line-height: 2rem;
+    font-family: Roboto;
+    font-weight: 400;
+    margin-bottom: 3rem;
+}
+
+.chefeImg {
+    position: absolute;
+    transform: translate(920px, -850px);
+}
+
+.formularioSection {
+    margin-bottom: 45rem;
+}
+
+.mainCourse {
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+}
+
+.arrow1 {
+    position: absolute;
+    transform: translate(-1300px, 200px);
+}
+
+.arrow2 {
+    position: absolute;
+    transform: translate(100px, 200px);
+}
+
+.enderecoSection {
+    height: 100vh;
+}
+
+.errorImg {
+    position: absolute;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    width: 600px;
+    height: 600px;
+    background-color: rgb(199, 191, 191);
+    padding: 10rem;
+    transform: translate(400px, 150px);
+}
+
+.aviso {
+    font-family: Roboto, sans-serif;
+    font-size: 20px;
+    width:300px;
+    text-align: center;
+    font-weight: 600;
+    margin-top: 2rem;
+    transform: translateX(-10px);
+}
+
+.descricao {
+    position: relative;
+    font-family: Roboto;
+    font-size: 15px;
+    font-weight: 300;
+    margin-top: 1rem;
+    width: 500px;
+    transform: translateX(-100px);
+}
+
+.endereco {
+    position: absolute;
+    transform: translate(1100px, 150px);
+    width: 300px;
+}
+
+.enderecoTitulo {
+    font-family: Playfair Display;
+    font-size: 50px;
+    font-weight: 600;
+    width: 250px;
+    margin-bottom: 2rem;
+}
+
+.enderecoP {
+    font-family: Roboto, sans-serif;
+    font-size: 15px;
+    font-weight: 300;
+    margin-bottom: 1rem;
+}
+
+.enderecoEnd {
+    font-family: Roboto, sans-serif;
+    font-size: 15px;
+    font-weight: 300;
+    margin-bottom: 1rem;
+}
+.end1 {
+    margin-top: 2.5rem;
+}
+
+.enderecoEmail {
+    font-family: Roboto, sans-serif;
+    font-size: 15px;
+    font-weight: 300;
+    margin-bottom: 1rem;
+}
+
+.email1 {
+    margin-top: 2rem;
+}
+
+.rodape {
+    position: absolute;
+    background-color: rgb(2, 2, 40);
+    display: inline-block;
+    height: 60vh;
+    width: 100%;
+    color: white;
+    transform: translateY(100px);
+}
+
+.rodape a {
+    color: white;
+}
+
+.rodape div {
+    width: 200px;
+    
+}
+
+.topProducts{
+    position: absolute;
+    top:auto;
+    transform: translate(300px, 200px);
+}
+
+.quickLinks {
+    position: absolute;
+    transform: translate(500px, 200px);
+}
+
+.features {
+    position: absolute;
+    transform: translate(700px, 200px);
+}
+
+.resources {
+    position: absolute;
+    transform: translate(900px, 200px);
+}
+
+.newlester {
+    position: absolute;
+    transform: translate(1100px, 200px);
+}
+
+.rodapeTitulo {
+    margin-bottom: 1rem;
+}
+
+.lsterP {
+    width: 200px;
+    margin-bottom: 2rem;
+}
+
+.rodapeInput {
+    background-color: transparent;
+    border: solid 0.2px beige;
+}
+
+.fa-solid {
+    padding: 1rem 2rem 1rem 1rem;
+    text-align: center;
+    background-color: rgb(214, 214, 173);
+}
+
+.newlester button {
+    position: relative;
+    transform: translate(400px, -80px);
+}
+
+.pCopy {
+    position: absolute;
+    transform: translate(300px, 500px);
+}
+
+.seletor {
+    background-color: transparent;
+    border: none;
+    font-family: Playfair Display;
+    font-size: 20px;
+    font: 600;
+    text-transform: uppercase;
+    outline: none;
+}
+
+.imagens {
+    display: inline-block;
+    width: 100%;
+}
+
+.imagens1 {
+    margin-left: 13rem;
+}
+
+.imagensTexto {
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(20, 19, 19, 0.764);
+    width: 300px;
+    height: 150px;
+    position: absolute;
+    color: white;
+    transform: translate(30px, -190px);
+}
+
+.imagensTitulo {
+    font-family: Playfair Display;
+    font-size: 25px;
+    padding-top: 1rem;
+    margin-bottom: 1rem;
+    font-weight: 600;
+}
+
+.imagensP {
+    font-family: Roboto, sans-serif;
+    font-size: 17px;
+    font-weight: 400;
+    border-top: solid 0.8px white;
+    margin: 0 1rem 0 1rem;
+    padding-top: 1rem;
+}
+
+.parte2 {
+    position: absolute;
+    transform: translate(540px, -225px);
+}
+
+.parte3 {
+    position: absolute;
+    transform: translate(1080px, -225px);
+}
+
+.posts {
+    margin-top: 7rem;
+    height: 320vh;
+}
+
+.post1 {
+    width: 500px;
+}
+
+.postConteudo img {
+    width: 700px;
+}
+
+.postConteudo {
+    position: relative;
+    transform: translate(500px, -150px);
+}
+
+.postTitutlo, .postTexto, .postView {
+    transform: translateX(200px);
+}
+
+
+.infoPost {
+    position: relative;
+    transform: translate(500px, -600px);
+    width: 150px;
+}
+
+.infoPost p {
+    margin-top: 1rem;
+}
+
+.postTitutlo {
+    font-family: Roboto, sans-serif;
+    font-size: 25px;
+    font-weight: 500;
+    margin-top: 2rem;
+    margin-bottom: 1rem;
+}
+
+.postTexto {
+    line-height: 1.5rem;
+    font-family: Roboto;
+    font-size: 16px;
+    font-weight: 400;
+    margin-bottom: 1.5rem;
+}
+
+.postView {
+    background-color: transparent;
+    border: solid 0.6px rgb(202, 202, 156);
+    padding: 0.5rem 1.5rem;
+    margin-bottom: 2rem;
+    font-family: Roboto, sans-serif;
+    font-size: 20px;
+}
+
+.p2 {
+    transform: translateY(-150px);
+}
+.p3 {
+    transform: translateY(-300px);
+}
+.p4 {
+    transform: translateY(-450px);
+}
+.p5 {
+    transform: translateY(-600px);
+}
+
+.user {
+    position: absolute;
+    width: 300px;
+    background-color: rgb(220, 212, 212);
+    text-align: center;
+    position: relative;
+    transform: translate(1300px, -3300px);
+    padding: 2rem;
+}
+
+.search input {
+    width: 200px;
+}
+
+.iFinal {
+    transform: translate(80px, -80px);
+}
+
+.search {
+    border-bottom: solid rgb(243, 243, 234) 0.4px;
+    height: 80px;
+}
+
+.userInfo {
+    margin-top: 2rem;
+}
+
+.userInfo img, h2, p {
+    margin-bottom: 1rem;
+}
+
+.userInfo h2 {
+    font-family: Roboto, sans-serif;
+    font-size: 24px;
+    font-weight: 500;
+}
+
+.userInfo > .userProf {
+    font-family: Roboto, sans-serif;
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.userText {
+    font-family: Roboto;
+    font-size: 15px;
+    font-weight: 400;
+}
+
+.popularPosts, .postCategories, .newLesterPart, .tagClouds {
+    padding-top: 3rem;
+    border-top: solid rgb(243, 243, 234) 0.4px;
+}
+
+.popularPostsTitulo {
+    background-color: rgb(215, 215, 162);
+    padding: 1rem 0 0.5rem 0;
+    font-family: Playfair Display;
+    font-size: 22px;
+    font-weight: 600;
+    color: white;
+    margin-bottom: 2rem;
+}
+
+.categoriesTitulo {
+    text-align: center;
+}
+
+.popular1 {
+    display: inline-block;
+    width: 400px;
+    text-align: start;
+}
+
+.popularText, .popularTime {
+    font-family: Roboto, sans-serif;
+    font-size: 12px;
+    font-weight: 400;
+    color: black;
+    transform: translate(120px, -60px);
+}
+
+.postCategories {
+    text-align: start;
+}
+
+.cat1 {
+    display: inline-block;
+    width: 250px;
+    border-bottom: solid rgb(243, 243, 234) 0.4px;
+    height: 50px;
+}
+
+.catNum {
+    width: 100px;
+    transform: translate(200px, -30px);
+}
+
+.newTexto {
+    font-family: Roboto, sans-serif;
+    font-size: 15px;
+    font-weight: 500;
+    margin-bottom: 2rem;
+}
+
+.newlesterInput input {
+    width: 200px;
+    margin-left: -1.5rem;
+}
+
+.newlesterButton {
+    background-color: rgb(220, 220, 162);
+    border: none;
+    outline: none;
+    font-family: Playfair Display;
+    font-size: 18px;
+    padding: 0.5rem 1rem;
+    color: white;
+    transform: translate(80px, -85px);
+}
+
+.tag {
+    background-color: transparent;
+    width: 100px;
+    padding: 0.5rem;
+    border: solid black 0.1px;
+    font-family: Roboto, sans-serif;
+}
+
+.t1 {
+    transform: translate(120px, -38px);
+}
+
+.indice div {
+    width: 50px;
+}
+
+.arrowCabe {
+    background-color: transparent;
+}
+
+.pequenoTexto {
+    width: 600px;
+    background-color: rgb(247, 243, 243);
+    text-align: justify;
+    margin-left: 30rem;
+    padding: 1rem 3rem;
+    line-height: 1.5rem;
+    font-family: Roboto, sans-serif;
+    font-size: 15px;
+    margin-top: -15rem;
+    margin-bottom: 2rem;
+}
+
+.postsImagens {
+    margin-left: 30rem;
+}
+
+.postsImg1 {
+    margin-right: 1rem;
+}
+
+.postsImgTexto {
+    font-family: Roboto, sans-serif;
+    font-size: 15px;
+    line-height: 1.5rem;
+    width: 750px;
+    margin-top: 1rem;
+}
+
+.texo1 {
+    margin-bottom: 1rem;
+}
+
+.nextPrev {
+    display: inline-block;
+    width: 100%;
+    margin-left: 30rem;
+    margin-top: 2rem;
+}
+
+.perfilTexto {
+    position: relative;
+    transform: translate(70px, -60px);
+}
+
+.perfil2 {
+    position: absolute;
+    transform: translate(400px, -140px);
+}
+
+.desc {
+    font-family: Playfair Display;
+    font-size: 17px;
+}
+
+.descTitulo {
+    font-family: Roboto, sans-serif;
+    font-size: 18px;
+}
+
+.fotoperfil2 {
+    transform: translateX(205px);
+}
+
+.comentarios {
+    background-color: rgb(238, 234, 234);
+    width: 800px;
+    margin-left: 29rem;
+    padding-left: 2rem;
+    border: solid 0.4px rgb(230, 230, 184);
+    padding-top: 1.5rem;
+    padding-bottom: 2rem;
+}
+
+.comentariosTitulo {
+    text-align: center;
+    font-family: Playfair Display;
+    font-size: 18px;
+}
+
+.cometario1 {
+    display: inline-block;
+    width: 800px;
+    margin-top: 1rem;
+}
+
+.comentarioProfile {
+    display: inline-block;
+    width: 800px;
+}
+
+.profile {
+    display: inline-block;
+}
+
+.profileSettings li{
+    display: block;
+    margin: 0;
+    text-align: left;
+    margin-left: 5rem;
+    margin-bottom: 1rem;
+    transform: translateY(-70px);
+    font-family: Roboto, sans-serif;
+    font-size: 13px;
+}
+
+.cometarioBotao {
+    position: absolute;
+    transform: translate(600px, -130px);
+}
+
+.botao {
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    border: none;
+    background-color: transparent;
+    font-family: Playfair Display;
+    font-size: 18px;
+    border: solid 0.8px black;
+    padding: 0.2rem 1rem 0.1rem 1rem;
+    text-transform: uppercase;
+    cursor: pointer;
+}
+
+.comentarioFroms {
+    background-color: whitesmoke;
+    margin-top: 3rem;
+    width: 800px;
+    margin-left: 29rem;
+    padding-left: 2rem;
+    padding-top: 2rem;
+    padding-bottom: 1.5rem;
+}
+
+.comentarioFroms h2 {
+    text-align: center;
+    font-family: Playfair Display;
+    margin-bottom: 1.5rem;
+}
+
+.enterName {
+    width: 350px;
+    margin-right: 1rem;
+}
+
+.enterEmail {
+    width: 350px;
+}
+
+.linha2 {
+    width: 720px;
+}
+
+.linha3 {
+    width: 720px;
+}
+
+.envie {
+    margin-left: 18rem;
+    padding: 1rem 1.5rem;
+    background-color: rgb(186, 186, 123);
+    font-family: Roboto, sans-serif;
+    color: white;
+    text-transform: uppercase;
+    border: none;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.envie p {
+    margin: 0;
+}
