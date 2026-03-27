@@ -140,6 +140,7 @@ li {
 .decoracaoDireita {
     position: fixed;
     text-align: end;
+    right: 0;
     transform: translate(1769px, -600px);
     z-index: 999999999;
 }
